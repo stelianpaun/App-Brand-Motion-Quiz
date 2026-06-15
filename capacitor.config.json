@@ -1,0 +1,8 @@
+{
+  "appId": "ro.brandmotion.quiz",
+  "appName": "Quiz",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
